@@ -1,0 +1,20 @@
+{
+    "user": {
+        "name": "",
+        "organization": ""
+    },
+    "bitmap": {
+        "width": 400,
+        "height": 270,
+        "elements": []
+    },
+    "weather": {
+        "weather": "sun",
+        "temperature": "--"
+    },
+    "schedule": [],
+    "course": [],
+    "meta": {
+        "updatedAt": ""
+    }
+}

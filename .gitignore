@@ -1,0 +1,18 @@
+# ESP-IDF
+build/
+sdkconfig.old
+
+# Python
+__pycache__/
+*.pyc
+
+# generated bitmap
+output/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
